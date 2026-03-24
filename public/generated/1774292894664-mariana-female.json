@@ -1,0 +1,84 @@
+{
+  "image_type": "illustration",
+  "category": "children_character",
+  "style": "3D cartoon, soft shading, Pixar-like",
+  "background": {
+    "type": "none",
+    "description": "no background, isolated character, alpha transparency"
+  },
+  "main_subject": {
+    "type": "child",
+    "gender": "female",
+    "age_range": "young child (5-8)",
+    "pose": "standing, slightly angled to the left, right arm raised holding a magnifying glass",
+    "facial_expression": "soft smile, calm and pleasant",
+    "face_details": {
+      "shape": "oval",
+      "skin_tone": "light",
+      "nose": "small and straight",
+      "mouth": "open smile showing upper teeth",
+      "cheeks": "slightly rosy"
+    },
+    "eye_details": {
+      "size": "medium",
+      "color": "light brown",
+      "style": "natural, softly defined"
+    },
+    "hair": {
+      "color": "blonde",
+      "style": "straight, shoulder-length, side-parted",
+      "texture": "smooth"
+    },
+    "accessories": [
+      {
+        "type": "glasses",
+        "style": "large round frames",
+        "color": "dark gray",
+        "fit": "oversized, cartoon style"
+      },
+      {
+        "type": "magnifying_glass",
+        "position": "right hand",
+        "frame_color": "gray",
+        "lens": "transparent with subtle reflection",
+        "purpose": "exploration, curiosity"
+      }
+    ]
+  },
+  "clothing": {
+    "top": {
+      "type": "dress",
+      "color": "light pink",
+      "pattern": "small white floral",
+      "fit": "loose and comfortable",
+      "details": [
+        "short sleeves",
+        "waist seam with small bow detail",
+        "slightly flared skirt"
+      ]
+    },
+    "bottom": {
+      "type": "leggings",
+      "color": "teal",
+      "pattern": "subtle geometric"
+    },
+    "footwear": {
+      "type": "sneakers",
+      "color": "dark blue with pink accents",
+      "style": "casual sporty"
+    }
+  },
+  "proportions": {
+    "head_to_body_ratio": "exaggerated (cartoon style)",
+    "limbs": "short, rounded, childlike",
+    "overall_style": "cute, stylized proportions"
+  },
+  "lighting": {
+    "type": "soft studio lighting",
+    "intensity": "medium",
+    "shadows": "soft and diffused",
+    "highlights": "gentle highlights on hair, face, and glasses"
+  },
+  "mood": "playful, curious, joyful",
+  "theme": "exploration, learning, childhood curiosity"
+}

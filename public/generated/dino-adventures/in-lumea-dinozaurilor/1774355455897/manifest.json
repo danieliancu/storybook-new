@@ -1,0 +1,22 @@
+{
+  "categoryId": "dino-adventures",
+  "bookId": "in-lumea-dinozaurilor",
+  "versionId": "1774355455897",
+  "selectedInputs": {
+    "name": "Mariana",
+    "gender": "female",
+    "age": 6
+  },
+  "generatedCharacters": {
+    "main-child": {
+      "variants": {
+        "default": {
+          "imagePath": "/generated/dino-adventures/in-lumea-dinozaurilor/1774355455897/main-child/default.png"
+        },
+        "spread-story": {
+          "imagePath": "/generated/dino-adventures/in-lumea-dinozaurilor/1774355455897/main-child/spread-story.png"
+        }
+      }
+    }
+  }
+}

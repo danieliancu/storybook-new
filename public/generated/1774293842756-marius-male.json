@@ -1,0 +1,74 @@
+{
+  "image_type": "illustration",
+  "category": "children_character",
+  "style": "3D cartoon, soft shading, Pixar-like",
+  "background": {
+    "type": "none",
+    "description": "no background, isolated character, alpha transparency"
+  },
+  "main_subject": {
+    "type": "child",
+    "gender": "male",
+    "age_range": "young child (5-8)",
+    "pose": "standing, slightly angled to the right, right arm raised holding a magnifying glass",
+    "facial_expression": "happy, gentle smile",
+    "face_details": {
+      "shape": "round",
+      "skin_tone": "light with warm undertones",
+      "nose": "small and rounded",
+      "mouth": "wide smile, open slightly showing teeth",
+      "cheeks": "slightly chubby"
+    },
+    "eye_details": {
+      "size": "medium-large",
+      "color": "brown",
+      "style": "relaxed, slightly squinted with soft gaze"
+    },
+    "hair": {
+      "color": "light brown",
+      "style": "short, straight, neatly trimmed with slight fringe",
+      "texture": "smooth"
+    },
+    "accessories": [
+      {
+        "type": "magnifying_glass",
+        "position": "right hand",
+        "frame_color": "gray",
+        "lens": "transparent with slight reflection",
+        "purpose": "exploration, curiosity"
+      }
+    ]
+  },
+  "clothing": {
+    "top": {
+      "type": "t-shirt",
+      "color": "blue",
+      "fit": "regular",
+      "style": "simple casual"
+    },
+    "bottom": {
+      "type": "shorts",
+      "color": "green",
+      "pattern": "camouflage",
+      "length": "above knee"
+    },
+    "footwear": {
+      "type": "sneakers",
+      "color": "blue with white details",
+      "style": "casual sporty"
+    }
+  },
+  "proportions": {
+    "head_to_body_ratio": "slightly exaggerated (cartoon style)",
+    "limbs": "short and rounded",
+    "overall_style": "cute, child-friendly proportions"
+  },
+  "lighting": {
+    "type": "soft studio lighting",
+    "intensity": "medium",
+    "shadows": "soft and subtle",
+    "highlights": "gentle highlights on face, hair, and glasses"
+  },
+  "mood": "playful, curious, friendly",
+  "theme": "exploration, learning, curiosity"
+}

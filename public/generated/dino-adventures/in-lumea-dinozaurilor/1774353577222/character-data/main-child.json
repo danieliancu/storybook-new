@@ -1,0 +1,89 @@
+{
+  "categoryId": "dino-adventures",
+  "bookId": "in-lumea-dinozaurilor",
+  "versionId": "1774353577222",
+  "characterId": "main-child",
+  "selectedInputs": {
+    "name": "Marineasca Vasile",
+    "gender": "female",
+    "age": 5
+  },
+  "amendedCharacterJson": {
+    "image_type": "illustration",
+    "category": "children_character",
+    "style": "3D cartoon, soft shading, Pixar-like",
+    "background": {
+      "type": "none",
+      "description": "no background, isolated character, alpha transparency"
+    },
+    "main_subject": {
+      "type": "child",
+      "gender": "female",
+      "age_range": "young child (5-8)",
+      "pose": "standing, slightly angled to the left, right arm raised holding a magnifying glass",
+      "facial_expression": "calm, gentle closed-mouth smile",
+      "face_details": {
+        "shape": "oval with soft features",
+        "skin_tone": "deep brown",
+        "nose": "small and rounded",
+        "mouth": "open smile showing upper teeth",
+        "cheeks": "soft, lightly rounded"
+      },
+      "eye_details": {
+        "size": "medium",
+        "color": "dark brown",
+        "style": "almond-shaped, natural"
+      },
+      "hair": {
+        "color": "black",
+        "style": "long braided side ponytail with a high bun/top knot",
+        "texture": "smooth, neatly styled"
+      },
+      "accessories": [
+        {
+          "type": "magnifying_glass",
+          "position": "right hand",
+          "frame_color": "gray",
+          "lens": "transparent with subtle reflection",
+          "purpose": "exploration, curiosity"
+        }
+      ]
+    },
+    "clothing": {
+      "top": {
+        "type": "dress",
+        "color": "light pink",
+        "pattern": "small white floral",
+        "fit": "loose and comfortable",
+        "details": [
+          "short sleeves",
+          "waist seam with small bow detail",
+          "slightly flared skirt"
+        ]
+      },
+      "bottom": {
+        "type": "leggings",
+        "color": "teal",
+        "pattern": "subtle geometric"
+      },
+      "footwear": {
+        "type": "sneakers",
+        "color": "dark blue with pink accents",
+        "style": "casual sporty"
+      }
+    },
+    "proportions": {
+      "head_to_body_ratio": "exaggerated (cartoon style)",
+      "limbs": "short, rounded, childlike",
+      "overall_style": "cute, stylized proportions"
+    },
+    "lighting": {
+      "type": "soft studio lighting",
+      "intensity": "medium",
+      "shadows": "soft and diffused",
+      "highlights": "gentle highlights on hair, face, and glasses"
+    },
+    "mood": "playful, curious, joyful",
+    "theme": "exploration, learning, childhood curiosity"
+  }
+}

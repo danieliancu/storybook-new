@@ -1,0 +1,230 @@
+{
+  "categoryId": "dino-adventures",
+  "bookId": "in-lumea-dinozaurilor",
+  "versionId": "1774358111291",
+  "characterId": "main-child",
+  "selectedInputs": {
+    "name": "Mariana",
+    "gender": "female",
+    "age": 6
+  },
+  "amendedCharacterJson": {
+    "image_type": "illustration",
+    "category": "children_character",
+    "style": "3D cartoon, soft shading, Pixar-like",
+    "background": {
+      "type": "none",
+      "description": "no background, isolated character, alpha transparency"
+    },
+    "main_subject": {
+      "type": "child",
+      "gender": "female",
+      "age_range": "young child (5-8)",
+      "pose": "standing, slightly angled to the left, right arm raised holding a magnifying glass",
+      "facial_expression": "calm, slight closed-mouth smile",
+      "face_details": {
+        "shape": "oval with soft contours",
+        "skin_tone": "deep brown with warm undertones",
+        "nose": "small and gently rounded",
+        "mouth": "open smile showing upper teeth",
+        "cheeks": "soft, lightly rounded"
+      },
+      "eye_details": {
+        "size": "medium-large",
+        "color": "dark brown",
+        "style": "natural, relaxed"
+      },
+      "hair": {
+        "color": "black",
+        "style": "long braided hair gathered into a high bun with a long braid over one shoulder",
+        "texture": "smooth, tightly braided"
+      },
+      "accessories": [
+        {
+          "type": "magnifying_glass",
+          "position": "right hand",
+          "frame_color": "gray",
+          "lens": "transparent with subtle reflection",
+          "purpose": "exploration, curiosity"
+        }
+      ]
+    },
+    "clothing": {
+      "top": {
+        "type": "dress",
+        "color": "light pink",
+        "pattern": "small white floral",
+        "fit": "loose and comfortable",
+        "details": [
+          "short sleeves",
+          "waist seam with small bow detail",
+          "slightly flared skirt"
+        ]
+      },
+      "bottom": {
+        "type": "leggings",
+        "color": "teal",
+        "pattern": "subtle geometric"
+      },
+      "footwear": {
+        "type": "sneakers",
+        "color": "dark blue with pink accents",
+        "style": "casual sporty"
+      }
+    },
+    "proportions": {
+      "head_to_body_ratio": "exaggerated (cartoon style)",
+      "limbs": "short, rounded, childlike",
+      "overall_style": "cute, stylized proportions"
+    },
+    "lighting": {
+      "type": "soft studio lighting",
+      "intensity": "medium",
+      "shadows": "soft and diffused",
+      "highlights": "gentle highlights on hair, face, and glasses"
+    },
+    "mood": "playful, curious, joyful",
+    "theme": "exploration, learning, childhood curiosity"
+  },
+  "variantCharacterJsons": {
+    "default": {
+      "image_type": "illustration",
+      "category": "children_character",
+      "style": "3D cartoon, soft shading, Pixar-like",
+      "background": {
+        "type": "none",
+        "description": "no background, isolated character, alpha transparency"
+      },
+      "main_subject": {
+        "type": "child",
+        "gender": "female",
+        "age_range": "young child (5-8)",
+        "pose": "standing, slightly angled to the left, right arm raised holding a magnifying glass",
+        "facial_expression": "calm, slight closed-mouth smile",
+        "face_details": {
+          "shape": "oval with soft contours",
+          "skin_tone": "deep brown with warm undertones",
+          "nose": "small and gently rounded",
+          "mouth": "open smile showing upper teeth",
+          "cheeks": "soft, lightly rounded"
+        },
+        "eye_details": {
+          "size": "medium-large",
+          "color": "dark brown",
+          "style": "natural, relaxed"
+        },
+        "hair": {
+          "color": "black",
+          "style": "long braided hair gathered into a high bun with a long braid over one shoulder",
+          "texture": "smooth, tightly braided"
+        },
+        "accessories": [
+          {
+            "type": "magnifying_glass",
+            "position": "right hand",
+            "frame_color": "gray",
+            "lens": "transparent with subtle reflection",
+            "purpose": "exploration, curiosity"
+          }
+        ]
+      },
+      "clothing": {
+        "top": {
+          "type": "dress",
+          "color": "light pink",
+          "pattern": "small white floral",
+          "fit": "loose and comfortable",
+          "details": [
+            "short sleeves",
+            "waist seam with small bow detail",
+            "slightly flared skirt"
+          ]
+        },
+        "bottom": {
+          "type": "leggings",
+          "color": "teal",
+          "pattern": "subtle geometric"
+        },
+        "footwear": {
+          "type": "sneakers",
+          "color": "dark blue with pink accents",
+          "style": "casual sporty"
+        }
+      },
+      "proportions": {
+        "head_to_body_ratio": "exaggerated (cartoon style)",
+        "limbs": "short, rounded, childlike",
+        "overall_style": "cute, stylized proportions"
+      },
+      "lighting": {
+        "type": "soft studio lighting",
+        "intensity": "medium",
+        "shadows": "soft and diffused",
+        "highlights": "gentle highlights on hair, face, and glasses"
+      },
+      "mood": "playful, curious, joyful",
+      "theme": "exploration, learning, childhood curiosity"
+    },
+    "spread-02": {
+      "image_type": "illustration",
+      "category": "children_character",
+      "style": "3D cartoon, Pixar-like, soft shading",
+      "aspect_ratio": "2:3",
+      "background": {
+        "type": "transparent",
+        "pattern": "checkerboard"
+      },
+      "main_subject": {
+        "type": "child",
+        "gender": "female",
+        "age_range": "young child (5-8)",
+        "pose": "standing sideways, facing left, relaxed posture with arms down",
+        "facial_expression": "calm, slight closed-mouth smile",
+        "gaze_direction": "forward (towards left side)",
+        "face_details": {
+          "shape": "oval with soft contours",
+          "skin_tone": "deep brown with warm undertones",
+          "nose": "small and gently rounded",
+          "mouth": "open smile showing upper teeth",
+          "cheeks": "soft, lightly rounded"
+        },
+        "eye_details": {
+          "size": "medium-large",
+          "color": "dark brown",
+          "style": "natural, relaxed"
+        },
+        "hair": {
+          "color": "black",
+          "style": "long braided hair gathered into a high bun with a long braid over one shoulder",
+          "texture": "smooth, tightly braided"
+        },
+        "accessories": []
+      },
+      "clothing": {
+        "top": {
+          "type": "dress",
+          "color": "pink",
+          "pattern": "small white flowers",
+          "details": "short sleeves, decorative bow at the back"
+        },
+        "bottom": {
+          "type": "leggings",
+          "color": "teal",
+          "pattern": "subtle texture"
+        },
+        "footwear": {
+          "type": "sneakers",
+          "color": "blue",
+          "details": "white sole"
+        }
+      },
+      "lighting": {
+        "type": "studio soft light",
+        "direction": "top-left",
+        "intensity": "soft",
+        "shadows": "very subtle"
+      },
+      "render_quality": "high resolution, clean edges, soft gradients"
+    }
+  }
+}

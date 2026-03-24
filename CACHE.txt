@@ -1,0 +1,110 @@
+1. Cache de identitate, nu de imagine finală
+Asta e varianta bună.
+
+Păstrezi ca activ reutilizabil:
+
+reference photo fingerprint
+amendedCharacterJson rezultat din extracție
+eventual un identity profile derivat
+Apoi pentru fiecare pagină nouă:
+
+folosești descriptorul variantei paginii
+aplici peste el identitatea deja extrasă
+generezi doar varianta nouă
+Asta economisește:
+
+un apel de extracție facială
+parte din latență
+consistență mai bună între pagini
+Dar nu economisește generația de imagine finală pentru fiecare poziție nouă, fiindcă postura și silueta tot trebuie regenerate.
+
+2. Cache de imagine bază și transformări ulterioare
+Asta ajută doar limitat.
+
+Dacă “următoarele imagini” diferă doar prin:
+
+scalare
+poziționare
+cropping
+mici repoziționări în spread
+atunci poți reutiliza exact aceeași imagine PNG și doar o compui diferit în pagini.
+În cazul ăsta nu mai generezi din nou deloc.
+
+Dar dacă diferă:
+
+pose
+orientare profil/față
+brațe sus/jos
+accesorii
+siluetă
+haine diferite
+atunci imaginea finală nu mai poate fi doar rescalată. Trebuie alt asset generat.
+
+Pentru cazul tău concret
+Din ce ai spus:
+
+același personaj
+aceleași haine
+se schimbă doar pozițiile și dimensiunile
+Aici sunt două scenarii:
+
+A. Se schimbă doar poziția în pagină și mărimea pe pagină
+Atunci da, cache-ul imaginii ajută mult.
+Generezi o singură dată varianta personajului și apoi:
+
+o inserezi în toate spreadurile
+schimbi doar CSS/layout
+cost aproape zero pentru paginile următoare
+B. Se schimbă și postura / unghiul
+Atunci nu ajunge aceeași imagine.
+În cazul ăsta te ajută cache-ul de identitate, nu cache-ul imaginii finale.
+
+Ce economii reale poți obține
+Da, poți face economii reale, în funcție de nivelul de reutilizare.
+
+Cea mai bună ierarhie este:
+
+Identity cache
+hash al pozei userului
+reuse pentru extracția trăsăturilor
+mare economie dacă userul regenerează multe pagini
+Variant cache
+hash al resolvedVariantCharacterJson + templateImagePath + generation settings
+dacă exact aceeași variantă a fost deja generată, nu mai chemi OpenAI
+Placement reuse
+dacă pagina doar repoziționează aceeași variantă, nu mai generezi nimic nou
+doar refolosești PNG-ul existent în alt spread
+Cum aș lucra eu
+Aș împărți personajul în 3 niveluri:
+
+identity
+
+extrasă din fotografia copilului
+comună tuturor paginilor
+visual variant
+
+profil, frontal, running, sitting, etc.
+fiecare necesită asset separat
+placement
+
+unde apare în spread, la ce dimensiune
+asta nu necesită generare nouă
+Asta înseamnă:
+
+dacă paginile viitoare folosesc aceeași variantă vizuală, dar altă poziție: reuse total
+dacă folosesc altă variantă vizuală: regenerezi doar acea variantă
+dacă userul reîncearcă aceleași variante: cache hit
+Concluzia practică
+Da, ne ajută.
+Și da, poate reduce costul.
+
+Dar economia mare vine nu din “prima imagine finală” în sine, ci din:
+
+reutilizarea identității extrase
+reutilizarea variantelor deja generate
+separarea clară între variant și placement
+Dacă vrei, următorul pas bun este să implementăm:
+
+identity cache
+variant cache by hash
+și să permitem ca mai multe spreaduri să consume aceeași variantă vizuală fără generare nouă
