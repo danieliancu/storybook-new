@@ -10,17 +10,6 @@ const CATEGORY_ID = "dino-adventures";
 const BOOK_ID = "in-lumea-dinozaurilor";
 const CHARACTER_ID = "main-child";
 
-function readFileAsDataUrl(file) {
-  return new Promise((resolve, reject) => {
-    const reader = new FileReader();
-
-    reader.onload = () => resolve(reader.result);
-    reader.onerror = () => reject(new Error("Nu am putut citi fotografia selectată."));
-
-    reader.readAsDataURL(file);
-  });
-}
-
 function getEmptyGeneratedCharacters() {
   return {
     [CHARACTER_ID]: {
@@ -54,10 +43,12 @@ export default function CharacterCustomizer() {
   const [generatedJson, setGeneratedJson] = useState(null);
   const [generatedCharacters, setGeneratedCharacters] = useState(getEmptyGeneratedCharacters());
   const [versionId, setVersionId] = useState("");
+  const [draftId, setDraftId] = useState("");
 
   useEffect(() => {
     setGeneratedCharacters(getEmptyGeneratedCharacters());
     setVersionId("");
+    setDraftId("");
     setGeneratedJson(null);
     setWarnings([]);
     setError("");
@@ -80,6 +71,7 @@ export default function CharacterCustomizer() {
     setGeneratedJson(null);
     setGeneratedCharacters(getEmptyGeneratedCharacters());
     setVersionId("");
+    setDraftId("");
 
     try {
       setStatus("uploading");
@@ -106,8 +98,7 @@ export default function CharacterCustomizer() {
         throw new Error(extractData.error || "Extragerea trăsăturilor a eșuat.");
       }
 
-      const referencePhotoDataUrl = await readFileAsDataUrl(photoFile);
-
+      setDraftId(extractData.draftId || "");
       setWarnings(extractData.warnings || []);
       setGeneratedJson(extractData.amendedCharacterJson);
       setStatus("generating");
@@ -118,14 +109,7 @@ export default function CharacterCustomizer() {
           "Content-Type": "application/json"
         },
         body: JSON.stringify({
-          categoryId: CATEGORY_ID,
-          bookId: BOOK_ID,
-          characterId: CHARACTER_ID,
-          name: characterSelections.name.trim(),
-          gender: characterSelections.gender,
-          age: Number(characterSelections.age),
-          amendedCharacterJson: extractData.amendedCharacterJson,
-          referencePhotoDataUrl
+          draftId: extractData.draftId
         })
       });
 

@@ -43,6 +43,15 @@ export const bookDefinition = {
         letterSpacing: "0",
         color: "var(--ink)",
         textShadow: "0 2px 6px rgba(255, 255, 255, 0.3)"
+      },
+      storyBodyLight: {
+        fontFamily: "story",
+        fontWeight: 600,
+        fontSize: "min(31px, calc(100vw * 31 / 1377))",
+        lineHeight: "1.22",
+        letterSpacing: "0",
+        color: "#ffffff",
+        textShadow: "0 2px 10px rgba(0, 0, 0, 0.42)"
       }
     }
   },
@@ -94,6 +103,7 @@ export const bookDefinition = {
             height: 766,
             subjectMaxWidthRatio: 0.94,
             subjectMaxHeightRatio: 0.96,
+            minSubjectWidthRatio: 0.56,
             anchor: "bottom"
           },
           generationProfileByGender: {
@@ -144,6 +154,36 @@ export const bookDefinition = {
           imageByGender: {
             male: "/assets/categories/dino-adventures/books/in-lumea-dinozaurilor/characters/main-child/templates/template-spread-03-male.webp",
             female: "/assets/categories/dino-adventures/books/in-lumea-dinozaurilor/characters/main-child/templates/template-spread-03-female.webp"
+          }
+        },
+        "spread-04": {
+          id: "spread-04",
+          label: "Spread 4",
+          output: {
+            width: 423,
+            height: 671,
+            subjectMaxWidthRatio: 0.94,
+            subjectMaxHeightRatio: 0.96,
+            anchor: "bottom"
+          },
+          generationProfileByGender: {
+            male: {
+              pose: "walking forward, slightly angled to the right, left leg stepping ahead, arms relaxed and slightly bent",
+              composition: "full-body walking character placed in the center-right area of the scene, leaving space for the dinosaur on the far right",
+              camera_angle: "front three-quarter view at child height",
+              silhouette_priority: "clear walking silhouette with the body oriented toward the dinosaur"
+            },
+            female: {
+              pose: "walking forward, slightly angled to the right, left leg stepping ahead, arms relaxed and slightly bent",
+              composition: "full-body walking character placed in the center-right area of the scene, leaving space for the dinosaur on the far right",
+              camera_angle: "front three-quarter view at child height",
+              silhouette_priority: "clear walking silhouette with the body oriented toward the dinosaur"
+            }
+          },
+          descriptiveJsonByGender: characterVariantDescriptors["spread-04"],
+          imageByGender: {
+            male: "/assets/categories/dino-adventures/books/in-lumea-dinozaurilor/characters/main-child/templates/template-spread-04-male.webp",
+            female: "/assets/categories/dino-adventures/books/in-lumea-dinozaurilor/characters/main-child/templates/template-spread-04-female.webp"
           }
         }
       }

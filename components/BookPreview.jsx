@@ -46,6 +46,7 @@ export default function BookPreview({ preview }) {
             fill
             priority={spreadIndex === 0}
             sizes="(max-width: 1377px) 100vw, 1377px"
+            style={spread.background.style}
           />
           {spread.layers.map((layer) => renderLayer(layer, spreadIndex))}
         </div>

@@ -447,5 +447,155 @@ export const characterVariantDescriptors = {
       mood: "curious, playful, excited",
       theme: "exploration, discovery, childhood curiosity"
     }
+  },
+  "spread-04": {
+    male: {
+      image_type: "illustration",
+      category: "children_character",
+      style: "3D cartoon, soft shading, Pixar-like",
+      background: {
+        type: "none",
+        description: "no background, isolated character, soft neutral gradient remnants"
+      },
+      main_subject: {
+        type: "child",
+        gender: "male",
+        age_range: "young child (5-8)",
+        pose: "walking forward, slightly angled to the right, left leg stepping ahead, arms relaxed and slightly bent",
+        facial_expression: "happy, excited smile with open mouth",
+        gaze_direction: "forward",
+        face_details: {
+          shape: "round with soft cheeks",
+          skin_tone: "light with warm peach undertones",
+          nose: "small and rounded",
+          mouth: "open smile showing upper teeth",
+          cheeks: "slightly chubby and lifted"
+        },
+        eye_details: {
+          size: "large",
+          color: "brown",
+          style: "cartoon exaggerated with glossy highlights"
+        },
+        hair: {
+          color: "brown",
+          style: "short, side-swept with volume",
+          texture: "smooth and slightly glossy"
+        },
+        accessories: [
+          {
+            type: "glasses",
+            style: "large rounded rectangular frames",
+            color: "dark gray/black",
+            fit: "slightly oversized for cute effect"
+          }
+        ]
+      },
+      clothing: {
+        top: {
+          type: "t-shirt",
+          color: "blue",
+          fit: "regular",
+          style: "simple casual"
+        },
+        bottom: {
+          type: "shorts",
+          color: "turquoise/green",
+          pattern: "tropical leaf pattern",
+          length: "above knee"
+        },
+        footwear: {
+          type: "sneakers",
+          color: "blue with white sole and laces",
+          style: "casual sporty"
+        }
+      },
+      proportions: {
+        head_to_body_ratio: "slightly exaggerated (cartoon style)",
+        limbs: "short and rounded",
+        overall_style: "cute, child-friendly proportions"
+      },
+      lighting: {
+        type: "soft studio lighting",
+        intensity: "medium",
+        shadows: "soft and subtle",
+        highlights: "gentle highlights on face, hair, and glasses"
+      },
+      mood: "playful, energetic, friendly",
+      theme: "childhood, movement, curiosity"
+    },
+    female: {
+      image_type: "illustration",
+      category: "children_character",
+      style: "3D cartoon, soft shading, Pixar-like",
+      background: {
+        type: "none",
+        description: "no background, isolated character, soft neutral gradient remnants"
+      },
+      main_subject: {
+        type: "child",
+        gender: "female",
+        age_range: "young child (5-8)",
+        pose: "walking forward, slightly angled to the right, left leg stepping ahead, arms relaxed and slightly bent",
+        facial_expression: "happy, excited smile with open mouth",
+        gaze_direction: "forward",
+        face_details: {
+          shape: "round with soft cheeks",
+          skin_tone: "light with warm peach undertones",
+          nose: "small and rounded",
+          mouth: "open smile showing upper teeth",
+          cheeks: "slightly chubby and lifted"
+        },
+        eye_details: {
+          size: "large",
+          color: "brown",
+          style: "cartoon exaggerated with glossy highlights"
+        },
+        hair: {
+          color: "brown",
+          style: "long",
+          texture: "smooth and slightly glossy"
+        },
+        accessories: [
+          {
+            type: "glasses",
+            style: "large rounded rectangular frames",
+            color: "dark gray/black",
+            fit: "slightly oversized for cute effect"
+          }
+        ]
+      },
+      clothing: {
+        top: {
+          type: "t-shirt",
+          color: "blue",
+          fit: "regular",
+          style: "simple casual"
+        },
+        bottom: {
+          type: "skirt",
+          color: "turquoise/green",
+          pattern: "tropical leaf pattern",
+          length: "above knee"
+        },
+        footwear: {
+          type: "sneakers",
+          color: "blue with white sole and laces",
+          style: "casual sporty"
+        }
+      },
+      proportions: {
+        head_to_body_ratio: "slightly exaggerated (cartoon style)",
+        limbs: "short and rounded",
+        overall_style: "cute, child-friendly proportions"
+      },
+      lighting: {
+        type: "soft studio lighting",
+        intensity: "medium",
+        shadows: "soft and subtle",
+        highlights: "gentle highlights on face, hair, and glasses"
+      },
+      mood: "playful, energetic, friendly",
+      theme: "childhood, movement, curiosity"
+    }
   }
 };

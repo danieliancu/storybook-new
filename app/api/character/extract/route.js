@@ -1,16 +1,14 @@
 import { NextResponse } from "next/server";
 
 import { logServerError, toErrorResponse } from "@/lib/app-error";
-import { parseCharacterFormData } from "@/lib/character-service";
-import { extractCharacterFeaturesFromPhoto } from "@/lib/openai";
+import { extractCharacterDraftFromForm } from "@/lib/character-service";
 
 export const runtime = "nodejs";
 
 export async function POST(request) {
   try {
     const formData = await request.formData();
-    const payload = await parseCharacterFormData(formData);
-    const result = await extractCharacterFeaturesFromPhoto(payload);
+    const result = await extractCharacterDraftFromForm(formData);
 
     return NextResponse.json(result);
   } catch (error) {

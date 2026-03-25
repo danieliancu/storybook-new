@@ -1,16 +1,14 @@
 import { NextResponse } from "next/server";
 
 import { logServerError, toErrorResponse } from "@/lib/app-error";
-import { parseGeneratePayload } from "@/lib/character-service";
-import { generateCharacterVariantsForBook } from "@/lib/openai";
+import { generateCharacterFromDraft } from "@/lib/character-service";
 
 export const runtime = "nodejs";
 
 export async function POST(request) {
   try {
     const payload = await request.json();
-    const parsed = parseGeneratePayload(payload);
-    const result = await generateCharacterVariantsForBook(parsed);
+    const result = await generateCharacterFromDraft(payload);
 
     return NextResponse.json(result);
   } catch (error) {
